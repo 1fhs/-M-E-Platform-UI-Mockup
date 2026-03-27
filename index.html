@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تصور نظام التقييم والمتابعة</title>
+  <meta name="description" content="واجهة HTML تجريبية لنظام التقييم والمتابعة قابلة للرفع على GitHub Pages" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">M&E</div>
+        <div>
+          <h1>منصة التقييم والمتابعة</h1>
+          <p>نموذج واجهات أولي</p>
+        </div>
+      </div>
+
+      <nav class="menu">
+        <button class="menu-item active" data-section="dashboard">لوحة التحكم</button>
+        <button class="menu-item" data-section="projects">المشاريع</button>
+        <button class="menu-item" data-section="indicators">المؤشرات</button>
+        <button class="menu-item" data-section="activities">الأنشطة والزيارات</button>
+        <button class="menu-item" data-section="beneficiaries">المستفيدون</button>
+        <button class="menu-item" data-section="forms">النماذج</button>
+        <button class="menu-item" data-section="reports">التقارير</button>
+        <button class="menu-item" data-section="settings">الإعدادات</button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="mini-card">
+          <strong>ملاحظة</strong>
+          <p>هذا عرض UX/UI فقط لتصور شكل النظام قبل التطوير الفعلي.</p>
+        </div>
+      </div>
+    </aside>
+
+    <main class="content">
+      <header class="topbar">
+        <div>
+          <h2 id="pageTitle">لوحة التحكم التنفيذية</h2>
+          <p>تصور بصري لواجهة نظام متابعة البرامج والمشاريع والنتائج</p>
+        </div>
+        <div class="topbar-actions">
+          <button class="ghost-btn">تصدير PDF</button>
+          <button class="primary-btn">إضافة مشروع</button>
+        </div>
+      </header>
+
+      <section class="page-section active" id="dashboard">
+        <div class="hero-grid">
+          <div class="hero-card large">
+            <div class="section-head">
+              <div>
+                <span class="eyebrow">Executive Dashboard</span>
+                <h3>ملخص الأداء العام</h3>
+              </div>
+              <span class="badge success">FY 2026</span>
+            </div>
+            <p class="muted">واجهة مناسبة للإدارة العليا والمانحين، تعرض تقدم البرامج، الإنجاز الشهري، والتنبيهات الحرجة.</p>
+            <div class="stats-grid">
+              <article class="stat-card">
+                <span>عدد المشاريع</span>
+                <strong>24</strong>
+                <small>+3 هذا الربع</small>
+              </article>
+              <article class="stat-card">
+                <span>المستفيدون</span>
+                <strong>18,450</strong>
+                <small>62% إناث</small>
+              </article>
+              <article class="stat-card">
+                <span>نسبة الإنجاز</span>
+                <strong>78%</strong>
+                <small>مقابل الخطة السنوية</small>
+              </article>
+              <article class="stat-card">
+                <span>المؤشرات المتعثرة</span>
+                <strong>5</strong>
+                <small>تحتاج متابعة</small>
+              </article>
+            </div>
+          </div>
+
+          <div class="hero-card">
+            <div class="section-head">
+              <h3>تنبيهات سريعة</h3>
+              <span class="badge warning">4 جديد</span>
+            </div>
+            <ul class="alert-list">
+              <li><span class="dot red"></span> تأخر رفع تقرير مشروع التعليم لشهر مارس</li>
+              <li><span class="dot yellow"></span> مؤشر الحماية أقل من المستهدف بـ 12%</li>
+              <li><span class="dot green"></span> اعتماد نموذج جديد للمسوحات الميدانية</li>
+              <li><span class="dot blue"></span> تمت مزامنة 126 سجل من فرق الميدان</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <article class="panel">
+            <div class="section-head">
+              <h3>التقدم الشهري</h3>
+              <span class="muted">يناير - يونيو</span>
+            </div>
+            <div class="chart bars">
+              <div style="height:48%"><span>يناير</span></div>
+              <div style="height:58%"><span>فبراير</span></div>
+              <div style="height:63%"><span>مارس</span></div>
+              <div style="height:72%"><span>أبريل</span></div>
+              <div style="height:81%"><span>مايو</span></div>
+              <div style="height:76%"><span>يونيو</span></div>
+            </div>
+          </article>
+
+          <article class="panel">
+            <div class="section-head">
+              <h3>توزيع البرامج</h3>
+              <span class="muted">حسب القطاع</span>
+            </div>
+            <div class="donut-wrap">
+              <div class="donut"></div>
+              <ul class="legend">
+                <li><span class="legend-dot c1"></span> التعليم</li>
+                <li><span class="legend-dot c2"></span> الحماية</li>
+                <li><span class="legend-dot c3"></span> التمكين</li>
+                <li><span class="legend-dot c4"></span> بناء السلام</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <article class="panel">
+          <div class="section-head">
+            <h3>حالة المشاريع</h3>
+            <button class="ghost-btn small">عرض الكل</button>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>المشروع</th>
+                  <th>الممول</th>
+                  <th>المحافظة</th>
+                  <th>التقدم</th>
+                  <th>الحالة</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>تعزيز التعليم المبكر</td>
+                  <td>UNICEF</td>
+                  <td>عدن</td>
+                  <td><div class="progress"><span style="width:84%"></span></div></td>
+                  <td><span class="tag success">ضمن الخطة</span></td>
+                </tr>
+                <tr>
+                  <td>حماية الطفل في المجتمعات الهشة</td>
+                  <td>Save the Children</td>
+                  <td>تعز</td>
+                  <td><div class="progress"><span style="width:66%"></span></div></td>
+                  <td><span class="tag warning">مخاطر متوسطة</span></td>
+                </tr>
+                <tr>
+                  <td>التمكين الاقتصادي للشباب</td>
+                  <td>EU</td>
+                  <td>لحج</td>
+                  <td><div class="progress"><span style="width:49%"></span></div></td>
+                  <td><span class="tag danger">متأخر</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+      </section>
+
+      <section class="page-section" id="projects">
+        <div class="section-head page-head">
+          <div>
+            <h3>إدارة المشاريع</h3>
+            <p class="muted">عرض المشاريع، المانحين، الفترات الزمنية، والمناطق الجغرافية.</p>
+          </div>
+          <button class="primary-btn">مشروع جديد</button>
+        </div>
+
+        <div class="cards-grid">
+          <article class="project-card">
+            <div class="section-head">
+              <h4>تعزيز التعليم المبكر</h4>
+              <span class="tag success">نشط</span>
+            </div>
+            <p>برنامج يركز على الأطفال من 3-6 سنوات، التدريب، المساحات الصديقة للطفل، وتحسين جاهزية المدرسة.</p>
+            <div class="meta-grid">
+              <div><span>المانح</span><strong>UNICEF</strong></div>
+              <div><span>المدة</span><strong>12 شهر</strong></div>
+              <div><span>الموقع</span><strong>عدن / لحج</strong></div>
+              <div><span>الميزانية</span><strong>$420k</strong></div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="section-head">
+              <h4>الحماية المجتمعية</h4>
+              <span class="tag warning">قيد المراجعة</span>
+            </div>
+            <p>يتضمن إدارة الحالات، الإحالات، الدعم النفسي الاجتماعي، وزيارات التحقق الميداني.</p>
+            <div class="meta-grid">
+              <div><span>المانح</span><strong>SCI</strong></div>
+              <div><span>المدة</span><strong>18 شهر</strong></div>
+              <div><span>الموقع</span><strong>تعز / إب</strong></div>
+              <div><span>الميزانية</span><strong>$680k</strong></div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="section-head">
+              <h4>تمكين الشباب</h4>
+              <span class="tag info">مخطط</span>
+            </div>
+            <p>يشمل التدريب المهني، منح صغيرة، تتبع فرص العمل، وقياس الأثر بعد 3 و 6 أشهر.</p>
+            <div class="meta-grid">
+              <div><span>المانح</span><strong>EU</strong></div>
+              <div><span>المدة</span><strong>9 أشهر</strong></div>
+              <div><span>الموقع</span><strong>لحج / أبين</strong></div>
+              <div><span>الميزانية</span><strong>$250k</strong></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="page-section" id="indicators">
+        <div class="section-head page-head">
+          <div>
+            <h3>المؤشرات والنتائج</h3>
+            <p class="muted">متابعة baseline / target / actual مع إشارات الأداء.</p>
+          </div>
+          <button class="ghost-btn">إضافة مؤشر</button>
+        </div>
+
+        <article class="panel">
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>المؤشر</th>
+                  <th>الخط الأساس</th>
+                  <th>المستهدف</th>
+                  <th>المحقق</th>
+                  <th>الإنجاز</th>
+                  <th>الحالة</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>عدد الأطفال الملتحقين بالتعليم المبكر</td>
+                  <td>320</td>
+                  <td>2,000</td>
+                  <td>1,650</td>
+                  <td>82%</td>
+                  <td><span class="tag success">جيد</span></td>
+                </tr>
+                <tr>
+                  <td>عدد جلسات الدعم النفسي</td>
+                  <td>40</td>
+                  <td>240</td>
+                  <td>130</td>
+                  <td>54%</td>
+                  <td><span class="tag warning">متوسط</span></td>
+                </tr>
+                <tr>
+                  <td>عدد المستفيدين من التدريب المهني</td>
+                  <td>0</td>
+                  <td>600</td>
+                  <td>190</td>
+                  <td>31%</td>
+                  <td><span class="tag danger">منخفض</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+      </section>
+
+      <section class="page-section" id="activities">
+        <div class="section-head page-head">
+          <div>
+            <h3>الأنشطة والزيارات الميدانية</h3>
+            <p class="muted">جدولة الأنشطة، رفع الأدلة، وتتبع الزيارات والتحقق.</p>
+          </div>
+          <button class="primary-btn">إضافة نشاط</button>
+        </div>
+
+        <div class="grid-2">
+          <article class="panel">
+            <h3>الجدول القادم</h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <strong>زيارة تحقق ميداني - عدن</strong>
+                <span>الأحد 14 أبريل · 09:00 ص</span>
+              </div>
+              <div class="timeline-item">
+                <strong>اجتماع مراجعة مؤشرات الحماية</strong>
+                <span>الثلاثاء 16 أبريل · 11:30 ص</span>
+              </div>
+              <div class="timeline-item">
+                <strong>تدريب مشرفي التعليم</strong>
+                <span>الخميس 18 أبريل · 08:30 ص</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="panel">
+            <h3>رفع الأدلة</h3>
+            <div class="upload-box">
+              <div class="upload-icon">⬆</div>
+              <strong>اسحب الملفات هنا أو اضغط للرفع</strong>
+              <p>صور، PDF، ملفات حضور، أو روابط خارجية</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="page-section" id="beneficiaries">
+        <div class="section-head page-head">
+          <div>
+            <h3>قاعدة بيانات المستفيدين</h3>
+            <p class="muted">بطاقات فردية، فلترة حسب النوع والعمر والموقع والتدخل.</p>
+          </div>
+          <button class="ghost-btn">استيراد Excel</button>
+        </div>
+
+        <div class="grid-2">
+          <article class="panel">
+            <h3>بطاقة مستفيد</h3>
+            <div class="profile-card">
+              <div class="avatar">أ</div>
+              <div>
+                <strong>أمل محمد صالح</strong>
+                <p>عدن · 5 سنوات · تعليم مبكر</p>
+                <div class="inline-tags">
+                  <span class="tag info">أنثى</span>
+                  <span class="tag success">نشط</span>
+                  <span class="tag">مُسجل</span>
+                </div>
+              </div>
+            </div>
+            <div class="meta-grid">
+              <div><span>رقم المستفيد</span><strong>BEN-2026-0192</strong></div>
+              <div><span>ولي الأمر</span><strong>محمد صالح</strong></div>
+              <div><span>آخر متابعة</span><strong>2026-03-18</strong></div>
+              <div><span>مستوى الخطورة</span><strong>منخفض</strong></div>
+            </div>
+          </article>
+
+          <article class="panel">
+            <h3>فلترة سريعة</h3>
+            <div class="form-grid">
+              <label>المحافظة<input type="text" value="عدن" /></label>
+              <label>البرنامج<input type="text" value="التعليم المبكر" /></label>
+              <label>الفئة العمرية<input type="text" value="3 - 6 سنوات" /></label>
+              <label>الحالة<input type="text" value="نشط" /></label>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="page-section" id="forms">
+        <div class="section-head page-head">
+          <div>
+            <h3>النماذج والاستبيانات</h3>
+            <p class="muted">تصور لواجهة تصميم النماذج وربطها بالبيانات الميدانية.</p>
+          </div>
+          <button class="primary-btn">إنشاء نموذج</button>
+        </div>
+
+        <div class="grid-2">
+          <article class="panel">
+            <h3>منشئ النموذج</h3>
+            <div class="builder-list">
+              <div class="builder-item"><span>حقل نصي</span><small>اسم المستفيد</small></div>
+              <div class="builder-item"><span>قائمة منسدلة</span><small>المحافظة</small></div>
+              <div class="builder-item"><span>اختيار متعدد</span><small>نوع الخدمة</small></div>
+              <div class="builder-item"><span>رفع مرفق</span><small>صورة / PDF</small></div>
+            </div>
+          </article>
+
+          <article class="panel">
+            <h3>معاينة النموذج</h3>
+            <div class="form-preview">
+              <label>اسم النشاط<input type="text" placeholder="مثال: زيارة تحقق ميداني" /></label>
+              <label>الموقع<select><option>عدن</option><option>تعز</option></select></label>
+              <label>مستوى الرضا<textarea placeholder="اكتب الملاحظات هنا"></textarea></label>
+              <button class="primary-btn full">حفظ النموذج</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="page-section" id="reports">
+        <div class="section-head page-head">
+          <div>
+            <h3>التقارير ولوحات التحليل</h3>
+            <p class="muted">تقارير مانحين، تقارير داخلية، وتصاميم جاهزة للتصدير.</p>
+          </div>
+          <button class="ghost-btn">إنشاء تقرير</button>
+        </div>
+
+        <div class="cards-grid reports-grid">
+          <article class="report-box">
+            <h4>Quarterly Donor Report</h4>
+            <p>تقرير ربع سنوي يركز على النتائج، التحديات، والقصص الإنسانية.</p>
+          </article>
+          <article class="report-box">
+            <h4>Indicator Performance Report</h4>
+            <p>تحليل المؤشرات مع مقارنة baseline وtarget وactual.</p>
+          </article>
+          <article class="report-box">
+            <h4>Field Visit Verification</h4>
+            <p>تقرير توثيق الزيارات الميدانية، الصور، وأدلة التنفيذ.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="page-section" id="settings">
+        <div class="section-head page-head">
+          <div>
+            <h3>الإعدادات والصلاحيات</h3>
+            <p class="muted">إدارة المستخدمين، الأدوار، وربط المنصة بالأنظمة الأخرى.</p>
+          </div>
+          <button class="primary-btn">إضافة مستخدم</button>
+        </div>
+
+        <div class="grid-2">
+          <article class="panel">
+            <h3>الأدوار</h3>
+            <div class="role-list">
+              <div class="role-row"><strong>Admin</strong><span>وصول كامل</span></div>
+              <div class="role-row"><strong>M&E Manager</strong><span>مؤشرات وتقارير</span></div>
+              <div class="role-row"><strong>Field Officer</strong><span>رفع بيانات ميدانية</span></div>
+              <div class="role-row"><strong>Donor Viewer</strong><span>عرض فقط</span></div>
+            </div>
+          </article>
+
+          <article class="panel">
+            <h3>تكاملات</h3>
+            <div class="integrations">
+              <div class="integration-box">Microsoft 365</div>
+              <div class="integration-box">KoBoToolbox</div>
+              <div class="integration-box">Power BI</div>
+              <div class="integration-box">SharePoint</div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+            </html>
+  
